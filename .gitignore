@@ -1,0 +1,24 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Neovim state (keep repo clean)
+swap/
+view/
+undo/
+sessions/
+shada/
+pack/            # never track packpath installs here
+
+# Lazy / plugin artifacts (outside this repo path, but safe to ignore if created here)
+plugin/packer_compiled.lua
+
